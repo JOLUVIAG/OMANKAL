@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251d">
+  <meta name="description" content="Conoce OMANKAL, vinos elaborados a base de miel.">
+  <title>OMANKAL | Vinos de miel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="age-screen" id="ageScreen" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+    <div class="age-card">
+      <div class="brand-mark">OMANKAL</div>
+      <p class="eyebrow">VINOS A BASE DE MIEL</p>
+      <h1 id="ageTitle">Una experiencia para adultos</h1>
+      <p>Para entrar a este sitio debes tener la mayoría de edad legal para consumir bebidas alcohólicas en tu lugar de residencia.</p>
+      <div class="age-actions">
+        <button class="btn btn-gold" id="ageYes">Sí, soy mayor de edad</button>
+        <button class="btn btn-outline" id="ageNo">No, salir</button>
+      </div>
+      <small>Consume responsablemente. Prohibida la venta a menores de edad.</small>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#inicio" aria-label="OMANKAL, inicio">OMANKAL<span>®</span></a>
+    <nav class="desktop-nav">
+      <a href="#coleccion">Nuestros vinos</a>
+      <a href="#historia">Nuestra esencia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="cart-trigger" id="openCart" aria-label="Abrir carrito">
+      <span>Carrito</span><span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">EL ARTE DE TRANSFORMAR LA MIEL</p>
+        <h1>El carácter de la miel.<br><em>Una copa para descubrir.</em></h1>
+        <p class="hero-text">Conoce la colección de vinos OMANKAL, elaborados a base de miel.</p>
+        <a class="btn btn-gold" href="#coleccion">Explorar colección <span>→</span></a>
+        <p class="hero-note">Disfruta con moderación · Solo para mayores de edad</p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/botellas-omankal.webp" alt="Las tres botellas OMANKAL: etiquetas blanca, crema y negra">
+        <div class="photo-caption">Colección OMANKAL</div>
+      </div>
+    </section>
+
+    <section class="intro" id="historia">
+      <p class="eyebrow">OMANKAL</p>
+      <h2>Una identidad con raíces en la miel.</h2>
+      <p>OMANKAL presenta vinos elaborados a base de miel en tres perfiles: dulce, medio y seco. Explora sus distintas expresiones y encuentra la que más te guste.</p>
+    </section>
+
+    <section class="collection section-wrap" id="coleccion">
+      <div class="section-heading">
+        <div><p class="eyebrow">LA COLECCIÓN</p><h2>Tres formas de disfrutar la miel.</h2></div>
+        <p>Descubre los tres perfiles de OMANKAL.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="assets/botellas-omankal.webp" alt="Botella OMANKAL de etiqueta blanca" class="crop crop-sweet"><span class="label-tag">Etiqueta blanca</span></div>
+          <div class="product-info"><p class="eyebrow">PERFIL DULCE</p><h3>OMANKAL Dulce</h3><p>Vino a base de miel · Perfil dulce.</p><div class="product-bottom"><span class="price">Precio por consultar</span><button class="add-btn" data-product="dulce">Agregar +</button></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="assets/botellas-omankal.webp" alt="Botella OMANKAL de etiqueta crema" class="crop crop-medium"><span class="label-tag">Etiqueta crema</span></div>
+          <div class="product-info"><p class="eyebrow">PERFIL MEDIO</p><h3>OMANKAL Medio</h3><p>Vino a base de miel · Perfil medio.</p><div class="product-bottom"><span class="price">Precio por consultar</span><button class="add-btn" data-product="medio">Agregar +</button></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="assets/botellas-omankal.webp" alt="Botella OMANKAL de etiqueta negra" class="crop crop-dry"><span class="label-tag">Etiqueta negra</span></div>
+          <div class="product-info"><p class="eyebrow">PERFIL SECO</p><h3>OMANKAL Seco</h3><p>Vino a base de miel · Perfil seco.</p><div class="product-bottom"><span class="price">Precio por consultar</span><button class="add-btn" data-product="seco">Agregar +</button></div></div>
+        </article>
+      </div>
+      <p class="catalog-note">Las presentaciones, capacidades, precios y disponibilidad se confirmarán directamente con OMANKAL.</p>
+    </section>
+
+    <section class="responsible">
+      <p class="eyebrow">DISFRUTA RESPONSABLEMENTE</p>
+      <h2>Elige, comparte y disfruta con moderación.</h2>
+      <p>Producto exclusivo para personas mayores de edad. No conduzcas si consumes bebidas alcohólicas.</p>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div><a class="wordmark footer-mark" href="#inicio">OMANKAL<span>®</span></a><p>Vinos a base de miel.</p></div>
+    <div class="footer-links"><a href="https://www.facebook.com/OMANKAL.MEXICO/?locale=es_LA" target="_blank" rel="noopener">Facebook</a><a href="#coleccion">Colección</a><a href="#contacto">Contacto</a></div>
+    <small>© <span id="year"></span> OMANKAL. Todos los derechos reservados.</small>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-head"><div><p class="eyebrow">TU SELECCIÓN</p><h2>Carrito</h2></div><button class="close-cart" id="closeCart" aria-label="Cerrar carrito">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Tu carrito está vacío.</p></div>
+    <div class="cart-foot"><p>Los precios y la disponibilidad se confirman con OMANKAL.</p><button class="btn btn-gold checkout" id="checkout">Enviar pedido por WhatsApp</button><small>El pedido no se confirma ni se cobra desde esta página.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
